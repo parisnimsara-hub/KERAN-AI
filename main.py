@@ -42,6 +42,9 @@ while True:
         current_date = datetime.now().strftime("%B %d, %Y")
         speak("Today is " + current_date)
 
+    elif command == "country":
+        speak("The country is Sri Lanka.")
+
     elif command == "exit":
         speak("Goodbye! Have a nice day.")
         break
